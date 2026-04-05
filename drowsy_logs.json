@@ -1,0 +1,322 @@
+[
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 12.959908,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 13.295391,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 13.469248,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 13.623491,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 13.976846,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 14.355517,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 14.53181,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 14.717301,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 14.897041,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 15.043644,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 15.252883,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 15.446611,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 16.109198,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 16.476563,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 17.029456,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 17.726324,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 21.837116,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 22.035774,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 22.346359,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 22.536008,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 22.734483,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 22.893935,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 23.074082,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 24.073976,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 24.245021,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 24.415097,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 24.611127,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 24.817725,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 25.001396,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 25.867762,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 26.638985,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 28.537918,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 29.080966,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 29.789975,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 29.96157,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 30.145982,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 30.327012,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 30.51156,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 30.719169,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 30.918613,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 31.112872,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 31.298993,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 31.485213,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 31.665849,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 31.874863,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 36.433352,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 36.83662,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 38.317086,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 41.028754,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 41.276854,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 41.497979,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 41.742415,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 41.992883,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 42.220024,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 42.454422,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 42.694659,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 42.912406,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:21:55.899120",
+    "duration_seconds": 43.134998,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 1.296621,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 1.434662,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 1.551341,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 1.700723,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 2.195167,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-04-05T23:22:55.556004",
+    "duration_seconds": 2.322931,
+    "severity": "low"
+  }
+]
